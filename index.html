@@ -1,272 +1,569 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es" data-theme="dark">
 
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
-    <link rel="shortcut icon" href="./src/M.png" type="image/x-icon">
-    <link rel="icon" type="image/jpg" href="./src/M.png" />
-    <link href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@700&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alan Morua | Desarrollador Full Stack (Java · Python · React)</title>
+  <meta name="description"
+    content="Portafolio 2026 de Alan Morua. Desarrollador Full Stack con +3 años en producción (Java, Spring Boot, Python, FastAPI, Streamlit y React), sistemas financieros (BYMA / FIX) y desarrollo web optimizado. Disponible 100% remoto.">
+  <link rel="canonical" href="https://alan-morua.netlify.app/">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
 
-    <title>Alan Morua - Portfolio</title>
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:title" content="Alan Morua | Desarrollador Full Stack (Java · Python · React)">
+  <meta property="og:description"
+    content="+3 años construyendo sistemas de alta disponibilidad en Java (BYMA / FIX), aplicaciones en Python (FastAPI / Streamlit) y desarrollo web con React.">
+  <meta property="og:url" content="https://alan-morua.netlify.app/">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="./style.css">
+
+  <!-- Schema.org Person JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Alan Morua",
+    "jobTitle": "Desarrollador Full Stack (Java · Python · React)",
+    "url": "https://alan-morua.netlify.app/",
+    "email": "mailto:alanmorua8@gmail.com",
+    "telephone": "+54-9-11-6223-3436",
+    "address": {
+      "@type": "PostalAddress",
+      "addressRegion": "Buenos Aires",
+      "addressCountry": "AR"
+    },
+    "sameAs": [
+      "https://github.com/AlanM-ARG",
+      "https://www.linkedin.com/in/alan-morua-533213252/"
+    ]
+  }
+  </script>
 </head>
 
-<body class="hidden">
-    <div class="loader" id="onload">
-        <div class="ball"></div>
-        <div class="ball"></div>
-        <div class="ball"></div>
-    </div>
-    <div id="app">
-        <a href="https://api.whatsapp.com/send?phone=5491162233436&text=Hi!%20I%20have%20the%20following%20question:"
-            target="_blank">
-            <img style="position: fixed;right: 0; bottom: 0;z-index:1;" class="mx-4 my-4" src="./src/whatsapp (4).png"
-                width="50" alt="" srcset="">
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Inicio - Alan Morua">
+        <span class="brand-mark">AM</span>
+        <span class="brand-text">Alan Morua</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Navegación principal">
+        <a href="#experiencia">Experiencia</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#stack">Stack</a>
+        <a href="#formacion">Formación</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Cambiar tema claro u oscuro"
+          title="Cambiar tema">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="./assets/Alan_Morua_CV.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-outline">
+          CV PDF
         </a>
-        <main>
-            <img style="position: absolute;" class="mx-4 my-4" width="60" src="./src/21-removebg-preview.png" alt="m">
-            <div class="home">
-                <div class="main1">
-                    <h1>Alan Morua</h1>
-                    <h2>Full Stack Java Web Developer</h2>
-                </div>
-                <div class="main2">
-                    <a href="#content" class="text-decoration-none button1">Projects<ion-icon
-                            name="arrow-down-circle-outline"></ion-icon></a>
-                </div>
-            </div>
-        </main>
-        <div id="content">
 
-            <h2 class="fs-1">Projects</h2>
-            <div id="carouselExampleCaptions" class="carousel carousel-dark slide" data-bs-ride="false">
-                <div class="carousel-indicators">
-                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
-                        aria-current="true" aria-label="Slide 1"></button>
-                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
-                        aria-label="Slide 2"></button>
-                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
-                        aria-label="Slide 3"></button>
-                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3"
-                        aria-label="Slide 4"></button>
-                </div>
-                <div class="carousel-inner">
-                    <div class="carousel-item active">
-                        <img src="./src/lightbank.png" class="d-block w-100" alt="lightbank">
-                        <div class="carousel-caption">
-                            <h6 class="text-white">LightBank</h6>
-                            <button type="button" @click="lightbank" class="btn1 mb-2"><span class="button_top">See
-                                    More...</span></button>
-                            <a class="text-white" href="#" @click="lightbank">See More...</a>
-                        </div>
-                    </div>
-                    <div class="carousel-item">
-                        <img src="./src/indiapetshop1.png" class="d-block w-100" alt="indiapetshop1">
-                        <div class="carousel-caption">
-                            <h6 class="text-white">India PetShop</h6>
-                            <a class="text-white" href="#" @click="indiaPetShop">See More...</a>
-                            <button type="button" @click="indiaPetShop" class="btn1 mb-2"><span class="button_top">See
-                                    More...</span></button>
-                        </div>
-                    </div>
-                    <div class="carousel-item">
-                        <img src="./src/thewinest.png" class="d-block w-100" alt="theWinest">
-                        <div class="carousel-caption theWinest">
-                            <h6 class="text-white">The Winest</h6>
-                            <a class="text-white" href="#" @click="theWinest">See More...</a>
-                            <button type="button" @click="theWinest" class="btn1 mb-2" data-bs-toggle="modal"
-                                data-bs-target="#exampleModal2" data-bs-whatever="@getbootstrap"><span
-                                    class="button_top">See More...</span></button>
-                        </div>
-                    </div>
-                    <div class="carousel-item">
-                        <img src="./src/portfolio.png" class="d-block w-100" alt="portfolio">
-                        <div class="carousel-caption">
-                            <h6 class="text-white">Portfolio</h6>
-                            <a class="text-white" href="#" @click="portfolio">See More...</a>
-                            <button type="button" @click="portfolio" class="btn1 mb-2"><span class="button_top">See
-                                    More...</span></button>
-                        </div>
-                    </div>
-                </div>
-                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
-                    data-bs-slide="prev">
-                    <ion-icon name="chevron-back-circle-outline" style="font-size: 3rem; color: black;"></ion-icon>
-                    <span class="visually-hidden">Previous</span>
-                </button>
-                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
-                    data-bs-slide="next">
-                    <ion-icon name="chevron-forward-circle-outline" style="font-size: 3rem; color: black;"></ion-icon>
-                    <span class="visually-hidden">Next</span>
-                </button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Disponible 100% Remoto · Full Stack (Java · Python · React)
+          </div>
+
+          <h1 class="hero-title">
+            Alan Morua
+            <span class="hero-subtitle">Desarrollador Full Stack · Java, Python &amp; React</span>
+          </h1>
+
+          <p class="hero-lead">
+            Construyo <strong>sistemas transaccionales de alta disponibilidad</strong> (Java 17/21, Spring Boot, Oracle,
+            Protocolo FIX), <strong>aplicaciones interactivas con React y Python (FastAPI / Streamlit)</strong> y
+            <strong>sitios web optimizados en producción</strong> enfocados en rendimiento y producto.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#proyectos" class="btn btn-primary">
+              Ver proyectos
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="./assets/Alan_Morua_CV.pdf" download="Alan_Morua_CV_FullStack_Java_Python_React_Remoto.pdf"
+              class="btn btn-secondary">
+              Descargar CV (PDF)
+            </a>
+            <a href="#contacto" class="btn btn-ghost">Contactar</a>
+          </div>
+
+          <div class="metrics-row">
+            <div class="metric-card">
+              <span class="metric-value">+3 años</span>
+              <span class="metric-label">Experiencia en producción</span>
             </div>
-            <h2 class="fs-1">My Skills</h2>
-            <div class="skills">
-                <div class="card1">
-                    <div class="header">
-                        <div class="img-box">
-                            <img src="./src/java.png" height="50" alt="" srcset="">
-                        </div>
-                        <h2 class="title">JAVA</h2>
-                    </div>
-                </div>
-                <div class="card1">
-                    <div class="header">
-                        <div class="img-box">
-                            <img src="./src/pngegg.png" height="50" alt="" srcset="">
-                        </div>
-                        <h2 class="title">SPRING</h2>
-                    </div>
-                </div>
-                <div class="card1">
-                    <div class="header">
-                        <div class="img-box">
-                            <img src="./src/api.png" height="50" alt="" srcset="">
-                        </div>
-                        <h2 class="title">REST</h2>
-                    </div>
-                </div>
-                <div class="card1">
-                    <div class="header">
-                        <div class="img-box">
-                            <img src="./src/584815fdcef1014c0b5e497a.png" height="50" alt="" srcset="">
-                        </div>
-                        <h2 class="title">POSTGRESQL</h2>
-                    </div>
-                </div>
-                <div class="card1">
-                    <div class="header">
-                        <div class="img-box">
-                            <img src="./src/gradle-elephant-icon-dark-green-secondary.png" height="50" alt="" srcset="">
-                        </div>
-                        <h2 class="title">GRADLE</h2>
-                    </div>
-                </div>
-                <div class="card1">
-                    <div class="header">
-                        <div class="img-box">
-                            <img src="./src/58480887cef1014c0b5e48ec.png" height="50" alt="" srcset="">
-                        </div>
-                        <h2 class="title">HIBERNATE</h2>
-                    </div>
-                </div>
-                <div class="card1">
-                    <div class="header">
-                        <div class="img-box">
-                            <img src="./src/github.png" height="50" alt="" srcset="">
-                        </div>
-                        <h2 class="title">GITHUB</h2>
-                    </div>
-                </div>
-                <div class="card1">
-                    <div class="header">
-                        <div class="img-box">
-                            <img src="./src/Git-Icon-1788C.png" height="50" alt="" srcset="">
-                        </div>
-                        <h2 class="title">GIT</h2>
-                    </div>
-                </div>
-                <div class="card1">
-                    <div class="header">
-                        <div class="img-box">
-                            <img src="./src/postman-icon.webp" height="50" alt="" srcset="">
-                        </div>
-                        <h2 class="title">POSTMAN</h2>
-                    </div>
-                </div>
-                <div class="card1">
-                    <div class="header">
-                        <div class="img-box">
-                            <img src="./src/vue.png" height="50" alt="" srcset="">
-                        </div>
-                        <h2 class="title">VUE JS</h2>
-                    </div>
-                </div>
-                <div class="card1">
-                    <div class="header">
-                        <div class="img-box">
-                            <img src="./src/js.png" height="50" alt="" srcset="">
-                        </div>
-                        <h2 class="title">JAVASCRIPT</h2>
-                    </div>
-                </div>
-                <div class="card1">
-                    <div class="header">
-                        <div class="img-box">
-                            <img src="./src/html.png" height="50" alt="" srcset="">
-                        </div>
-                        <h2 class="title">HTML5</h2>
-                    </div>
-                </div>
-                <div class="card1">
-                    <div class="header">
-                        <div class="img-box">
-                            <img src="./src/css-3.png" height="50" alt="" srcset="">
-                        </div>
-                        <h2 class="title">CSS3</h2>
-                    </div>
-                </div>
-                <div class="card1">
-                    <div class="header">
-                        <div class="img-box">
-                            <img src="./src/bootstrap.png" height="50" alt="" srcset="">
-                        </div>
-                        <h2 class="title">BOOTSTRAP 5</h2>
-                    </div>
-                </div>
-                <div class="card1">
-                    <div class="header">
-                        <div class="img-box">
-                            <img src="./src/React.png" height="50" alt="" srcset="">
-                        </div>
-                        <h2 class="title">REACT</h2>
-                    </div>
-                </div>
+            <div class="metric-card">
+              <span class="metric-value">BYMA / FIX</span>
+              <span class="metric-label">Mercado de capitales</span>
             </div>
+            <div class="metric-card">
+              <span class="metric-value">100% Remoto</span>
+              <span class="metric-label">Buenos Aires, Argentina</span>
+            </div>
+          </div>
         </div>
 
-    </div>
-    <footer>
-        <div class="d-flex justify-content-center align-items-center gap-4">
-            <a href="https://github.com/AlanM-ARG" target="_blank">
-                <img src="./src/github (1).png" width="40" alt="" srcset="">
-            </a>
-            <a href="https://www.instagram.com/alanmorua17/" target="_blank">
-                <img src="./src/instagram (1).png" width="40" alt="" srcset="">
-            </a>
-            <a href="https://www.linkedin.com/in/alan-morua-533213252/" target="_blank">
-                <img src="./src/linkedin (2).png" width="40" alt="" srcset="">
-            </a>
+        <!-- Technical Profile Card -->
+        <aside class="hero-panel reveal" aria-label="Resumen técnico de perfil">
+          <div class="terminal-card">
+            <div class="terminal-bar">
+              <span class="dot red"></span>
+              <span class="dot amber"></span>
+              <span class="dot green"></span>
+              <span class="terminal-title">alan-morua.profile.json</span>
+            </div>
+            <pre class="terminal-code"><code><span class="tk-punc">{</span>
+  <span class="tk-key">"role"</span>: <span class="tk-str">"Desarrollador Full Stack"</span>,
+  <span class="tk-key">"experience"</span>: <span class="tk-str">"3+ años en producción (2023 – 2026)"</span>,
+  <span class="tk-key">"focus"</span>: <span class="tk-punc">[</span>
+    <span class="tk-str">"Apps Web Full Stack (React / Python / Java)"</span>,
+    <span class="tk-str">"Microservicios &amp; Fintech (BYMA / FIX)"</span>,
+    <span class="tk-str">"Streamlit, FastAPI &amp; RAG con IA"</span>
+  <span class="tk-punc">]</span>,
+  <span class="tk-key">"core_stack"</span>: <span class="tk-punc">[</span>
+    <span class="tk-str">"Java 17/21"</span>, <span class="tk-str">"Spring Boot"</span>,
+    <span class="tk-str">"Python"</span>, <span class="tk-str">"Streamlit"</span>, <span class="tk-str">"FastAPI"</span>,
+    <span class="tk-str">"React"</span>, <span class="tk-str">"Oracle / PostgreSQL"</span>
+  <span class="tk-punc">]</span>,
+  <span class="tk-key">"modality"</span>: <span class="tk-bool">"100% Remoto"</span>
+<span class="tk-punc">}</span></code></pre>
+            <div class="terminal-footer">
+              <a href="https://github.com/AlanM-ARG" target="_blank" rel="noopener">github.com/AlanM-ARG ↗</a>
+              <a href="https://www.linkedin.com/in/alan-morua-533213252/" target="_blank" rel="noopener">LinkedIn ↗</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section" id="experiencia">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Trayectoria Profesional</span>
+          <h2>Experiencia en producción</h2>
+          <p>Más de 3 años construyendo sistemas financieros críticos de baja latencia, microservicios y seguridad entre plataformas.</p>
         </div>
-        <a class="text-white fs-6" href="mailto:alanmorua8@gmail.com">alanmorua8@gmail.com</a>
-        <p class="text-white d-flex align-items-center gap-1 fs-6 mb-0"><img src="./src/copyright.png" width="20"
-                alt=""> Alan Morua</p>
-        <p class="text-white fs-6 mb-0">
-            Buenos Aires, &nbsp;Argentina</p>
-        <a class="text-white fs-6" target="_blank"
-            href="https://drive.google.com/file/d/13z5Z6t-ApWNHqxX6RwzAdkYnDPFPb-eo/view?usp=sharing">Resume</a>
-    </footer>
+
+        <div class="timeline">
+          <article class="exp-card reveal">
+            <div class="exp-meta">
+              <span class="exp-badge active">Actualidad</span>
+              <span class="exp-date">Febrero 2025 – Presente</span>
+            </div>
+            <div class="exp-header">
+              <div>
+                <h3>Desarrollador Backend Java</h3>
+                <p class="exp-company">Tecnología de Valores S.A. · Ecosistema BYMA (Post-Trade y Liquidación)</p>
+              </div>
+            </div>
+            <ul class="exp-list">
+              <li>Desarrollo y evolución de los servicios <strong>BDM Instrumentos</strong> y <strong>BDM Agentes</strong> dentro del ecosistema MDM para los sistemas de Post-Trade y liquidación de BYMA.</li>
+              <li>Refactorización y migración de arquitectura legacy hacia <strong>microservicios en Java 21 y Spring Boot</strong> aplicando patrones de diseño orientados a alta disponibilidad.</li>
+              <li>Implementación de seguridad e identidad en backend mediante <strong>Okta, OAuth2, OpenID Connect y autenticación Machine-to-Machine (M2M)</strong>.</li>
+              <li>Gestión de bases de datos <strong>Oracle</strong> en entornos transaccionales y observabilidad/monitoreo proactivo en producción con <strong>Dynatrace y Prometheus</strong>.</li>
+              <li>Integración automatizada de flujos financieros mediante procesamiento avanzado de archivos <strong>XML</strong> y transferencias <strong>FTP</strong>.</li>
+            </ul>
+            <div class="tag-row">
+              <span>Java 21</span><span>Spring Boot</span><span>Microservicios</span><span>Oracle</span>
+              <span>Okta / M2M</span><span>Dynatrace</span><span>Prometheus</span><span>GitLab CI / Jenkins</span>
+            </div>
+          </article>
+
+          <article class="exp-card reveal">
+            <div class="exp-meta">
+              <span class="exp-badge">1 año 6 meses</span>
+              <span class="exp-date">Agosto 2023 – Febrero 2025</span>
+            </div>
+            <div class="exp-header">
+              <div>
+                <h3>Desarrollador Backend Java</h3>
+                <p class="exp-company">
+                  <a href="https://quintoimpacto.net/" target="_blank" rel="noopener">Quinto Impacto SRL ↗</a>
+                  · Plataforma de Trading Financiero
+                </p>
+              </div>
+            </div>
+            <ul class="exp-list">
+              <li>Construcción del core transaccional en <strong>Java 17 y JavaFX</strong> para una plataforma de trading de escritorio nativa utilizada por agentes del mercado.</li>
+              <li>Diseño de flujo de negociación 100% orientado a mensajería en tiempo real para la transmisión y recepción de órdenes, instrumentos y precios.</li>
+              <li>Implementación integral del <strong>Protocolo FIX</strong> para la comunicación directa y ruteo de órdenes contra el motor transaccional <strong>Millennium</strong>.</li>
+              <li>Desarrollo de lógica de negocio para la división de mercados operados y gestión de estados de conectividad ininterrumpida.</li>
+            </ul>
+            <div class="tag-row">
+              <span>Java 17</span><span>JavaFX</span><span>Protocolo FIX</span><span>Millennium</span>
+              <span>Tiempo Real</span><span>Alta Disponibilidad</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section section-alt" id="proyectos">
+      <div class="container">
+        <div class="section-head-row reveal">
+          <div class="section-head">
+            <span class="eyebrow">Trabajo Reciente (2023 – 2026)</span>
+            <h2>Proyectos destacados</h2>
+            <p>Sitios reales en producción para clientes, arquitectura moderna con IA/RAG y plataformas Full Stack Java.</p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filtrar proyectos por categoría">
+            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">Todos</button>
+            <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web &amp; Producción</button>
+            <button type="button" class="filter-btn" data-filter="ai" role="tab" aria-selected="false">IA &amp; Arquitectura</button>
+            <button type="button" class="filter-btn" data-filter="java" role="tab" aria-selected="false">Full Stack Java</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Featured Project 1: Adoquines Anselmo (2026 Live Client) -->
+          <article class="project-card project-featured reveal" data-category="web">
+            <div class="project-media">
+              <img src="./assets/adoquines.webp"
+                alt="Sitio web Adoquines Anselmo — Colocación de adoquines y pórfido patagónico"
+                loading="lazy" width="960" height="600">
+              <span class="project-pill pill-live">2026 · Cliente Real en Vivo</span>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-cat">Desarrollo Web · SEO Técnico · Producción</span>
+                <h3>Adoquines Anselmo</h3>
+              </div>
+              <p>
+                Sitio web comercial multipágina desarrollado y desplegado para cliente real con 30 años de trayectoria en
+                colocación de adoquines y pórfido patagónico en Zona Sur (Buenos Aires). Optimizado para máxima
+                velocidad de carga, posicionamiento local en Google y conversión directa de presupuestos vía WhatsApp.
+              </p>
+              <ul class="project-highlights">
+                <li><strong>SEO técnico completo:</strong> datos estructurados Schema.org JSON-LD (<code>HomeAndConstructionBusiness</code>), Open Graph, Twitter Cards, <code>sitemap.xml</code>, <code>robots.txt</code> y URLs canónicas.</li>
+                <li><strong>Performance web:</strong> purgado automático de CSS con <strong>PurgeCSS</strong>, assets optimizados en formato <strong>WebP</strong> y despliegue continuo en Vercel.</li>
+              </ul>
+              <div class="tag-row">
+                <span>HTML5 Semántico</span><span>CSS3</span><span>PurgeCSS</span>
+                <span>SEO / JSON-LD</span><span>WebP</span><span>Vercel</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://adoquinesanselmo.vercel.app/" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                  Ver sitio en vivo ↗
+                </a>
+                <a href="https://github.com/AlanM-ARG/adoquines-anselmo" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Bot Bíblico (2026 Python + RAG + FastAPI + Docker) -->
+          <article class="project-card reveal" data-category="ai">
+            <div class="project-media project-media-code">
+              <div class="arch-diagram" aria-hidden="true">
+                <div class="arch-node">UI Streamlit / FastAPI</div>
+                <div class="arch-arrow">↓</div>
+                <div class="arch-row">
+                  <div class="arch-node accent">Servicios &amp; LiteLLM</div>
+                  <div class="arch-node accent">RAG · ChromaDB</div>
+                </div>
+                <div class="arch-arrow">↓</div>
+                <div class="arch-node muted">Turso (libSQL) / SQLite · Docker · Pytest</div>
+              </div>
+              <span class="project-pill pill-arch">2026 · IA &amp; RAG</span>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-cat">Arquitectura Multi-Tenant · Python · IA</span>
+                <h3>Plataforma de Estudio con IA &amp; RAG</h3>
+              </div>
+              <p>
+                Aplicativo multi-usuario en Python con arquitectura desacoplada por capas (principios SOLID), búsqueda
+                semántica RAG local con <strong>ChromaDB</strong>, orquestación multi-modelo (<strong>LiteLLM / Gemini / Groq</strong>),
+                API REST en <strong>FastAPI</strong>, persistencia en Turso/SQLite, <strong>Docker Compose</strong> y suite TDD con Pytest.
+              </p>
+              <div class="tag-row">
+                <span>Python</span><span>Streamlit</span><span>FastAPI</span><span>ChromaDB (RAG)</span>
+                <span>Docker Compose</span><span>Turso / SQLite</span><span>Pytest</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/AlanM-ARG/bot-biblico" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+                  Ver repositorio en GitHub ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: LightBank -->
+          <article class="project-card reveal" data-category="java">
+            <div class="project-media">
+              <img src="./assets/lightbank.webp" alt="Captura de pantalla de LightBank Homebanking" loading="lazy" width="960" height="540">
+              <span class="project-pill">Full Stack Java</span>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-cat">Fintech · Homebanking Transaccional</span>
+                <h3>LightBank</h3>
+              </div>
+              <p>
+                Plataforma bancaria integral con arquitectura orientada a objetos en Java y Spring Boot: registro y
+                autenticación de clientes, gestión de cuentas, saldos y movimientos, transferencias interbancarias,
+                preaprobación de préstamos y ABM de tarjetas.
+              </p>
+              <div class="tag-row">
+                <span>Java</span><span>Spring Boot</span><span>Hibernate / JPA</span>
+                <span>PostgreSQL</span><span>Vue.js</span><span>API REST</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://youtu.be/OMfioNfoXHo" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                  Demo en YouTube ↗
+                </a>
+                <a href="https://github.com/AlanM-ARG/LightBank" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: The Winest -->
+          <article class="project-card reveal" data-category="java">
+            <div class="project-media">
+              <img src="./assets/thewinest.webp" alt="Captura de pantalla de The Winest e-Commerce" loading="lazy" width="960" height="540">
+              <span class="project-pill">Full Stack Java</span>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-cat">e-Commerce · Trabajo en Equipo</span>
+                <h3>The Winest</h3>
+              </div>
+              <p>
+                Tienda online Full Stack desarrollada en equipo con catálogo de productos, carrito de compras, gestión
+                de órdenes y persistencia en base de datos relacional sobre backend Java / Spring y frontend web interactivo.
+              </p>
+              <div class="tag-row">
+                <span>Java</span><span>Spring Boot</span><span>PostgreSQL</span>
+                <span>JavaScript</span><span>Bootstrap 5</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://www.youtube.com/watch?v=4obF2sOPCYM" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                  Demo en YouTube ↗
+                </a>
+                <a href="https://github.com/AlanM-ARG/wines" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: India Petshop -->
+          <article class="project-card reveal" data-category="web">
+            <div class="project-media">
+              <img src="./assets/indiapetshop.webp" alt="Captura de pantalla de India Petshop e-Commerce" loading="lazy" width="960" height="540">
+              <span class="project-pill">Frontend Web</span>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-cat">e-Commerce Web · Despliegue en Vivo</span>
+                <h3>India Petshop</h3>
+              </div>
+              <p>
+                Aplicación web e-Commerce responsiva desarrollada en equipo con catálogo dinámico, filtros por
+                categoría, detalle de productos y carrito de compras interactivo en el navegador.
+              </p>
+              <div class="tag-row">
+                <span>HTML5</span><span>CSS3</span><span>Bootstrap 5</span>
+                <span>JavaScript</span><span>Vue.js</span><span>Netlify</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://indiapetshop.netlify.app/index.html" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                  Ver sitio en vivo ↗
+                </a>
+                <a href="https://github.com/AlanM-ARG/indiapetshop" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack -->
+    <section class="section" id="stack">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Herramientas y Tecnologías</span>
+          <h2>Stack tecnológico 2026</h2>
+          <p>Tecnologías aplicadas diariamente en sistemas productivos financieros, automatización y desarrollo web.</p>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-card reveal">
+            <h3>Backend, Python &amp; Arquitectura</h3>
+            <div class="tag-row">
+              <span>Java 17 &amp; 21</span><span>Spring Boot</span><span>Hibernate / JPA</span>
+              <span>Python</span><span>FastAPI</span><span>Streamlit</span>
+              <span>Microservicios</span><span>APIs REST</span><span>Protocolo FIX</span><span>JavaFX</span>
+            </div>
+          </div>
+
+          <div class="stack-card reveal">
+            <h3>Frontend, Web &amp; SEO</h3>
+            <div class="tag-row">
+              <span>React</span><span>JavaScript</span><span>Vue.js</span>
+              <span>HTML5</span><span>CSS3</span><span>Bootstrap 5</span><span>PurgeCSS</span>
+              <span>SEO Técnico (JSON-LD)</span><span>Vercel &amp; Netlify</span><span>Postman</span>
+            </div>
+          </div>
+
+          <div class="stack-card reveal">
+            <h3>Bases de Datos &amp; IA / Datos</h3>
+            <div class="tag-row">
+              <span>Oracle</span><span>PostgreSQL</span><span>SQL Relacional</span>
+              <span>SQLite / Turso</span><span>ChromaDB (RAG)</span><span>LiteLLM</span>
+              <span>Procesamiento XML</span><span>FTP</span>
+            </div>
+          </div>
+
+          <div class="stack-card reveal">
+            <h3>Seguridad, CI/CD &amp; Observabilidad</h3>
+            <div class="tag-row">
+              <span>Okta</span><span>OAuth2 / OIDC</span><span>Autenticación M2M</span>
+              <span>Dynatrace</span><span>Prometheus</span><span>Jenkins</span>
+              <span>GitLab CI</span><span>Git &amp; GitHub</span><span>Maven &amp; Gradle</span>
+              <span>Docker Compose</span><span>Pytest</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section section-alt" id="formacion">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Formación Técnica</span>
+          <h2>Formación y especialización</h2>
+        </div>
+
+        <div class="edu-grid">
+          <article class="edu-card reveal">
+            <span class="exp-date">Agosto 2022 – Diciembre 2022</span>
+            <h3>Desarrollador Full Stack Java</h3>
+            <p class="edu-inst">MindHub LA · Bootcamp Intensivo</p>
+            <p>Entrenamiento práctico de alta intensidad bajo simulación laboral real con foco en Java, Spring Boot, PostgreSQL, APIs REST y desarrollo web.</p>
+            <a href="https://drive.google.com/file/d/1Rdz57HVyyYeDAJQzzPNXGiznGGxvKjDD/view?usp=drivesdk"
+              target="_blank" rel="noopener" class="text-link">Ver certificado ↗</a>
+          </article>
+
+          <article class="edu-card reveal">
+            <span class="exp-date">2023 – 2026 · Formación Continua</span>
+            <h3>Arquitectura Full Stack, Python &amp; Producción</h3>
+            <p class="edu-inst">Especialización práctica aplicada en proyectos reales</p>
+            <p>Profundización en microservicios Java 21, ecosistemas de alta disponibilidad (BYMA / Protocolo FIX / Okta), desarrollo con React, aplicaciones Python con FastAPI y Streamlit (RAG / Docker) y optimización web/SEO.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contacto">
+      <div class="container">
+        <div class="contact-box reveal">
+          <div class="contact-copy">
+            <span class="eyebrow">Contacto Directo</span>
+            <h2>¿Buscás un desarrollador Full Stack (Java · Python · React)?</h2>
+            <p>
+              Estoy disponible para oportunidades laborales <strong>100% remotas</strong> y proyectos freelance de
+              desarrollo web, APIs y aplicaciones a medida. Escribime directamente y coordinamos.
+            </p>
+            <div class="contact-email-row">
+              <a href="mailto:alanmorua8@gmail.com" class="email-link">alanmorua8@gmail.com</a>
+              <button type="button" class="btn btn-outline btn-sm" id="copy-email" data-email="alanmorua8@gmail.com">
+                Copiar email
+              </button>
+            </div>
+          </div>
+
+          <div class="contact-links">
+            <a href="https://api.whatsapp.com/send?phone=5491162233436&text=Hola%20Alan!%20Vi%20tu%20portafolio%20y%20quer%C3%ADa%20consultarte..."
+              target="_blank" rel="noopener" class="contact-tile">
+              <span class="tile-label">WhatsApp</span>
+              <span class="tile-value">+54 9 11 6223-3436 ↗</span>
+            </a>
+            <a href="https://www.linkedin.com/in/alan-morua-533213252/" target="_blank" rel="noopener" class="contact-tile">
+              <span class="tile-label">LinkedIn</span>
+              <span class="tile-value">Alan Morua ↗</span>
+            </a>
+            <a href="https://github.com/AlanM-ARG" target="_blank" rel="noopener" class="contact-tile">
+              <span class="tile-label">GitHub</span>
+              <span class="tile-value">github.com/AlanM-ARG ↗</span>
+            </a>
+            <a href="./assets/Alan_Morua_CV.pdf" download="Alan_Morua_CV_FullStack_Java_Python_React_Remoto.pdf" class="contact-tile">
+              <span class="tile-label">Currículum ATS</span>
+              <span class="tile-value">Descargar CV 2026 (PDF) ↓</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Alan Morua · Buenos Aires, Argentina</p>
+      <div class="footer-links">
+        <a href="https://github.com/AlanM-ARG" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/alan-morua-533213252/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:alanmorua8@gmail.com">Email</a>
+        <a href="#top">Volver arriba ↑</a>
+      </div>
     </div>
+  </footer>
 
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-
-    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
-        crossorigin="anonymous"></script>
-    <script src="//cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
-    <script src="./main.js"></script>
-    <script>
-        console.log("hola");
-    </script>
+  <script src="./main.js"></script>
 </body>
 
 </html>

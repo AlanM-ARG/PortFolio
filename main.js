@@ -1,90 +1,96 @@
-const { createApp } = Vue
-createApp({
-    data() {
-        return {
-        }
-    },
-    created() {
+(() => {
+  const root = document.documentElement;
 
-    },
-    methods: {
-        lightbank() {
-            Swal.fire({
-                width: 600,
-                padding: '1em',
-                background: '#252525',
-                html: '<h2 >LightBank</h2>' +
-                    '<h5 style="text-align: start;" class=" text-white">Category: Homebanking</h5>' +
-                    '<h5 style="text-align: start;" class=" text-white">Start Date: 21/09/2022</h5>' +
-                    '<h5 style="text-align: start;" class=" text-white">End Date: 22/11/2022</h5>' +
-                    '<h5 style="text-align: start;" class=" text-white">Repository: <a target="_blank" href="https://github.com/AlanM-ARG/LightBank">GitHub</a></h5>' +
-                    '<h5 style="text-align: start;" class=" text-white">Teamwork: No</h5>' +
-                    '<h5 style="text-align: start;" class=" text-white">Video URL: <a href="https://youtu.be/OMfioNfoXHo" target="_blank">YouTube</a></h5>' +
-                    '<h5 style="text-align: start;" class="d-flex justify-content-start align-items-center gap-2 flex-wrap text-white">Technologies: <img ' +
-                    'src="./src/Captura de pantalla (190).png" style="width:100%;"  alt="Technologies">'
-            })
-        },
-        indiaPetShop() {
-            Swal.fire({
-                width: 600,
-                padding: '1em',
-                background: '#252525',
-                html: '<h2 >India Petshop</h2>' +
-                    '<h5 style="text-align: start;" class=" text-white">Category: e-Commerce</h5>' +
-                    '<h5 style="text-align: start;" class=" text-white">Start Date: 16/09/2022</h5>' +
-                    '<h5 style="text-align: start;" class=" text-white">End Date: 20/09/2022</h5>' +
-                    '<h5 style="text-align: start;" class=" text-white">Repository: <a target="_blank" href="https://github.com/AlanM-ARG/indiapetshop">GitHub</a></h5>' +
-                    '<h5 style="text-align: start;" class=" text-white">Teamwork: Yes</h5>' +
-                    '<h5 style="text-align: start;" class=" text-white">Web URL: <a href="https://indiapetshop.netlify.app/index.html" target="_blank">India PetShop</a></h5>' +
-                    '<h5 style="text-align: start;" class="d-flex justify-content-start align-items-center gap-2 flex-wrap text-white">Technologies: <img ' +
-                    'src="./src/Captura de pantalla (191).png" style="width:100%;"  alt="Technologies">'
-            })
-        },
-        theWinest() {
-            Swal.fire({
-                width: 600,
-                padding: '1em',
-                background: '#252525',
-                html: '<h2 >The Winest</h2>' +
-                    '<h5 style="text-align: start;" class=" text-white">Category: e-Commerce</h5>' +
-                    '<h5 style="text-align: start;" class=" text-white">Start Date: 24/11/2022</h5>' +
-                    '<h5 style="text-align: start;" class=" text-white">End Date: 02/12/2022</h5>' +
-                    '<h5 style="text-align: start;" class=" text-white">Repository: <a target="_blank" href="https://github.com/AlanM-ARG/wines">GitHub</a></h5>' +
-                    '<h5 style="text-align: start;" class=" text-white">Teamwork: Yes</h5>' +
-                    '<h5 style="text-align: start;" class=" text-white">Video URL: <a href="https://www.youtube.com/watch?v=4obF2sOPCYM" target="_blank">YouTube</a></h5>' +
-                    '<h5 style="text-align: start;" class="d-flex justify-content-start align-items-center gap-2 flex-wrap text-white">Technologies: <img ' +
-                    'src="./src/Captura de pantalla (192).png" style="width:100%;" alt="Technologies">'
-            })
-        },
-        portfolio(){
-            Swal.fire({
-                width: 600,
-                padding: '1em',
-                background: '#252525',
-                html: '<h2 >Portfolio</h2>' +
-                    '<h5 style="text-align: start;" class=" text-white">Category: Portfolio</h5>' +
-                    '<h5 style="text-align: start;" class=" text-white">Start Date: 20/12/2022</h5>' +
-                    '<h5 style="text-align: start;" class=" text-white">End Date: 26/12/2022</h5>' +
-                    '<h5 style="text-align: start;" class=" text-white">Repository: <a target="_blank" href="https://github.com/AlanM-ARG/PortFolio">GitHub</a></h5>' +
-                    '<h5 style="text-align: start;" class=" text-white">Teamwork: No</h5>' +
-                    '<h5 style="text-align: start;" class="d-flex justify-content-start align-items-center gap-2 flex-wrap text-white">Technologies: <img ' +
-                    'src="./src/Captura de pantalla (191).png" style="width:100%;" alt="Technologies">'
-            })
-        
-        }
-    },
+  // Theme toggle (persisted)
+  const savedTheme = localStorage.getItem("am-theme");
+  if (savedTheme === "light" || savedTheme === "dark") {
+    root.setAttribute("data-theme", savedTheme);
+  }
 
-    computed: {
+  const themeBtn = document.getElementById("theme-toggle");
+  if (themeBtn) {
+    themeBtn.addEventListener("click", () => {
+      const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      localStorage.setItem("am-theme", next);
+    });
+  }
 
-    },
-    mounted() {
-            window.onload = ()=>{
-                let loader = document.querySelector('#onload').style
-                let hidden = document.querySelector('body')
-                hidden.classList.remove("hidden")
-                loader.opacity = 1;
-                (function fade(){(loader.opacity-=.1)<0?loader.display="none":setTimeout(fade,40)})();
-            }
+  // Mobile navigation
+  const menuToggle = document.getElementById("menu-toggle");
+  const navLinks = document.getElementById("nav-links");
+  if (menuToggle && navLinks) {
+    menuToggle.addEventListener("click", () => {
+      const open = navLinks.classList.toggle("is-open");
+      menuToggle.setAttribute("aria-expanded", String(open));
+    });
+    navLinks.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("is-open");
+        menuToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+  }
 
-    },
-}).mount('#app')
+  // Project category filter
+  const filterBtns = document.querySelectorAll(".filter-btn");
+  const projectCards = document.querySelectorAll("#projects-grid .project-card");
+  filterBtns.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const filter = btn.dataset.filter || "all";
+      filterBtns.forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle("is-active", active);
+        b.setAttribute("aria-selected", String(active));
+      });
+      projectCards.forEach((card) => {
+        const match = filter === "all" || card.dataset.category === filter;
+        card.classList.toggle("is-hidden", !match);
+      });
+    });
+  });
+
+  // Copy email helper
+  const copyBtn = document.getElementById("copy-email");
+  const toast = document.getElementById("toast");
+  let toastTimer = null;
+
+  function showToast(msg) {
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.classList.add("is-visible");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove("is-visible"), 2400);
+  }
+
+  if (copyBtn) {
+    copyBtn.addEventListener("click", async () => {
+      const email = copyBtn.dataset.email || "alanmorua8@gmail.com";
+      try {
+        await navigator.clipboard.writeText(email);
+        showToast("Email copiado: " + email);
+      } catch {
+        showToast("Email: " + email);
+      }
+    });
+  }
+
+  // Scroll reveal
+  const reveals = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            io.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.1, rootMargin: "0px 0px -24px 0px" }
+    );
+    reveals.forEach((el) => io.observe(el));
+  } else {
+    reveals.forEach((el) => el.classList.add("is-visible"));
+  }
+})();
